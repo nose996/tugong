@@ -23,9 +23,11 @@ header h1{font-family:Georgia,"Songti SC",SimSun,serif;font-size:26px;font-weigh
 header span{font-size:12px;color:var(--muted);letter-spacing:.08em}
 header .badge{margin-left:auto;font-size:11px;color:var(--accent);border:1px solid var(--accent);padding:1px 8px;border-radius:2px;letter-spacing:.04em}
 
-.sitenav{display:flex;flex-wrap:wrap;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
-.sitenav a{color:var(--muted);text-decoration:none;letter-spacing:.04em;border-bottom:1px solid transparent}
-.sitenav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.sitenav{display:flex;flex-wrap:wrap;align-items:center;gap:2px;margin:14px 0 0;padding:6px;background:var(--card);border:1px solid var(--line)}
+.sitenav a{font-size:13px;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:2px;letter-spacing:.02em}
+.sitenav a:hover{background:#EFEBE0;color:var(--accent)}
+.sitenav a.go{margin-left:auto;background:var(--accent);color:#FFF;font-weight:600;padding:6px 14px}
+.sitenav a.go:hover{background:#8E3110;color:#FFF}
 
 .bar{display:flex;gap:22px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line);align-items:flex-end}
 .field{display:flex;flex-direction:column;gap:5px}
@@ -128,9 +130,9 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);
     <a href="compress.html">压到 200K</a>
     <a href="rename.html">按名单改名</a>
     <a href="exif.html">去位置信息</a>
-    <a href="convert.html">转格式统一尺寸</a>
-    <a href="hire.html">找人代做</a>
+    <a href="convert.html">转格式</a>
     <a href="terms.html">收费与退款</a>
+    <a class="go" href="hire.html">找人代做 →</a>
   </nav>
 
   <div class="bar">

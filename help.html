@@ -37,8 +37,11 @@ code{background:#EFEBE0;padding:1px 5px;border-radius:2px;font-family:Consolas,"
 .cta{margin:30px 0 0;border:1px solid var(--accent);background:#FBF3EC;padding:16px 18px}
 .cta .t{font-size:15px;margin-bottom:6px}
 .cta a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);margin-right:14px;font-size:14px}
-.nav{font-size:12px;color:var(--muted);margin-top:8px}
-.nav a{color:var(--muted);text-decoration:none;margin-right:12px;border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px;margin:14px 0 0;padding:6px;background:#FFF;border:1px solid var(--line)}
+.nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:2px;letter-spacing:.02em}
+.nav a:hover{background:#EFEBE0;color:var(--accent)}
+.nav a.go{margin-left:auto;background:var(--accent);color:#FFF;font-weight:600;padding:6px 14px}
+.nav a.go:hover{background:#8E3110;color:#FFF}
 footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)}
 </style>
@@ -51,7 +54,7 @@ footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--
   </div>
   <div class="crumb">图工 · 出错了怎么办 · 更新于 2026-12-04</div>
   <div class="nav">
-    <a href="howto.html">怎么用</a><a href="help.html">出错了怎么办</a><a href="compress.html">压到指定大小</a><a href="rename.html">按名单改名</a><a href="exif.html">去位置信息</a><a href="terms.html">收费与退款</a>
+    <a href="howto.html">怎么用</a><a href="help.html">出错了怎么办</a><a href="compress.html">压到 200K</a><a href="rename.html">按名单改名</a><a href="exif.html">去位置信息</a><a href="convert.html">转格式</a><a href="terms.html">收费与退款</a><a class="go" href="hire.html">找人代做 →</a>
   </div>
 
   <h1>出错了怎么办</h1>

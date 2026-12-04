@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图工出错了怎么办：拖不进去、跑不动、体积变大、名字错位</title>
+<meta name="description" content="图工常见故障排查：图片拖不进去、处理到一半卡住、导出体积反而变大、改名错位、下载的 zip 打不开、手机上不能用。逐条给原因和解法。">
+<link rel="canonical" href="https://nose996.github.io/tugong/help.html">
+<meta property="og:title" content="图工出错了怎么办：拖不进去、跑不动、体积变大、名字错位">
+<meta property="og:description" content="图工常见故障排查：图片拖不进去、处理到一半卡住、导出体积反而变大、改名错位、下载的 zip 打不开、手机上不能用。逐条给原因和解法。">
+<meta property="og:url" content="https://nose996.github.io/tugong/help.html">
+<meta property="og:type" content="article">
+<style>
+:root{--paper:#F7F5F0;--ink:#16150F;--muted:#6D685C;--line:#DCD7C9;--accent:#B03E12;--card:#FFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.85;padding:0 20px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:36px 0 90px}
+.top{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+.top a{font-family:Georgia,"Songti SC",SimSun,serif;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.top span{font-size:11px;color:var(--muted);letter-spacing:.1em}
+.crumb{font-size:11px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+h1{font-family:Georgia,"Songti SC",SimSun,serif;font-size:29px;line-height:1.45;font-weight:600;margin:26px 0 10px;letter-spacing:.02em}
+.lead{font-size:15px;color:#3B372E;margin-bottom:6px}
+h2{font-size:16px;margin:34px 0 10px;padding-left:10px;border-left:3px solid var(--accent);letter-spacing:.04em}
+p{margin:10px 0}
+ol,ul{margin:10px 0 10px 22px}
+li{margin:6px 0}
+.step{border:1px solid var(--line);background:var(--card);padding:14px 16px;margin:10px 0}
+.step b{color:var(--accent);font-size:12px;letter-spacing:.1em;display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-size:11px;color:var(--muted);letter-spacing:.08em;font-weight:400}
+code{background:#EFEBE0;padding:1px 5px;border-radius:2px;font-family:Consolas,"Courier New",monospace;font-size:13px}
+.q{border-top:1px solid var(--line);padding:14px 0}
+.q b{display:block;margin-bottom:4px}
+.q span{color:var(--muted)}
+.cta{margin:30px 0 0;border:1px solid var(--accent);background:#FBF3EC;padding:16px 18px}
+.cta .t{font-size:15px;margin-bottom:6px}
+.cta a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);margin-right:14px;font-size:14px}
+.nav{font-size:12px;color:var(--muted);margin-top:8px}
+.nav a{color:var(--muted);text-decoration:none;margin-right:12px;border-bottom:1px solid var(--line)}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">图工</a>
+    <span>本地图片批处理</span>
+  </div>
+  <div class="crumb">图工 · 出错了怎么办 · 更新于 2026-12-04</div>
+  <div class="nav">
+    <a href="howto.html">怎么用</a><a href="help.html">出错了怎么办</a><a href="compress.html">压到指定大小</a><a href="rename.html">按名单改名</a><a href="exif.html">去位置信息</a><a href="terms.html">收费与退款</a>
+  </div>
+
+  <h1>出错了怎么办</h1>
+  <p class="lead">下面这些是实际会遇到的毛病，按「现象 → 原因 → 怎么办」写。找不到你的情况，把截图发我，我直接看。</p>
+
+  <h2>图拖不进去 / 拖进去没反应</h2>
+  <ul>
+    <li><b>拖的是文件夹</b>：先打开文件夹，Ctrl+A 全选里面的图再拖。部分浏览器不支持直接拖整个目录。</li>
+    <li><b>格式不支持</b>：HEIC、RAW、PSD 这类浏览器解不开。HEIC 在手机相册里先「导出为 JPG」。</li>
+    <li><b>文件在压缩包里</b>：zip 里的图要先解压出来，浏览器读不到包里的文件。</li>
+    <li><b>文件在网盘同步目录、还没下到本地</b>：等它下载完再拖。</li>
+  </ul>
+
+  <h2>处理到一半卡住 / 页面变白</h2>
+  <ul>
+    <li><b>一次太多</b>：单次控制在 300 张以内。几百张原图同时读进内存，浏览器会撑不住。</li>
+    <li><b>单张特别大</b>：一张 50 MB 以上的原图，先单独处理，别和几百张一起跑。</li>
+    <li><b>内存被别的标签页占着</b>：关掉其他大页面，刷新重来。已经下载的部分不受影响。</li>
+  </ul>
+
+  <h2>导出体积反而变大</h2>
+  <ul>
+    <li><b>PNG 转 PNG</b>：等于重编码一次，没有收益。要变小就转 JPG 或 WebP。</li>
+    <li><b>长边填大了</b>：填得比原图还大就是放大，体积自然涨。改 0 或改小。</li>
+    <li><b>原图已经被压过</b>：微信、平台发过一轮的图，再压收益很小。这种情况直接发原图更好。</li>
+  </ul>
+
+  <h2>改名错位了</h2>
+  <ul>
+    <li><b>顺序不对</b>：工具按你拖入的顺序排，不是你文件夹看起来的顺序。先在文件夹里按名称排序、Ctrl+A 全选，再一起拖。</li>
+    <li><b>名单里混了表头</b>：表头写 <code>name</code>、<code>文件名</code>、<code>标题</code> 会被自动跳过；写别的词会被当成一个名字，整体错一位。</li>
+    <li><b>名单比图多</b>：多出来的名字会被忽略，不会报错，但你要自己核对最后一两张。</li>
+  </ul>
+
+  <h2>下载的 zip 打不开</h2>
+  <ul>
+    <li>先确认下载完整（对比文件大小，别是 0 KB）。</li>
+    <li>Windows 自带解压对中文名 zip 有时会乱码，用 7-Zip 或 Bandizip 打开。</li>
+    <li>还是不行就把文件名和截图发我，我这边重新打一份给你。</li>
+  </ul>
+
+  <h2>手机上能用吗</h2>
+  <p>能打开，但手机浏览器对多文件选择和内存的限制很紧，几十张就容易失败。批量处理建议在电脑上做；只在手机上处理一两张，可以用系统相册自带的编辑功能。</p>
+
+  <div class="cta">
+    <div class="t">几十张、规则简单，用免费工具自己跑；几百张、规则复杂、或者根本不想碰，把活给我——按你的规矩做完打包发你，先给样品再收钱。</div>
+    <a href="hire.html">看价目 →</a><a href="index.html">打开免费工具 →</a><a href="terms.html">收费与退款口径 →</a>
+  </div>
+
+  <h2>常见问题</h2>
+    <div class="q"><b>出错会不会把原图弄坏？</b><span>不会。工具只读原文件，结果另存为新文件，原文件不动。</span></div>
+    <div class="q"><b>处理到一半关了页面，之前做的白费了吗？</b><span>已经点过「打包下载」的部分在下载目录里，不会丢；没下载的要重跑。</span></div>
+    <div class="q"><b>为什么同一批图两次跑出来的体积不一样？</b><span>浏览器编码器的实现和参数顺序可能带来微小差异，几十 KB 级别属正常。要完全可复现，用同一台机器、同一浏览器、同一参数。</span></div>
+
+  <footer>
+    <span>图工 · 一个人的公司 · 照片不出这台电脑</span>
+    <span>要现成的，加微信 nose2520</span>
+  </footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"出错会不会把原图弄坏？","acceptedAnswer":{"@type":"Answer","text":"不会。工具只读原文件，结果另存为新文件，原文件不动。"}},{"@type":"Question","name":"处理到一半关了页面，之前做的白费了吗？","acceptedAnswer":{"@type":"Answer","text":"已经点过「打包下载」的部分在下载目录里，不会丢；没下载的要重跑。"}},{"@type":"Question","name":"为什么同一批图两次跑出来的体积不一样？","acceptedAnswer":{"@type":"Answer","text":"浏览器编码器的实现和参数顺序可能带来微小差异，几十 KB 级别属正常。要完全可复现，用同一台机器、同一浏览器、同一参数。"}}]}</script>
+</body>
+</html>

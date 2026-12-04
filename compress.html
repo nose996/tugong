@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图片压到 200K 以内 / 指定大小：长边和质量怎么填</title>
+<meta name="description" content="平台要求单张不超过 200KB、500KB、2MB？给一套按目标体积反推长边和质量的对照表，一批图一次压完，打包下载，不上传。">
+<link rel="canonical" href="https://nose996.github.io/tugong/compress.html">
+<meta property="og:title" content="图片压到 200K 以内 / 指定大小：长边和质量怎么填">
+<meta property="og:description" content="平台要求单张不超过 200KB、500KB、2MB？给一套按目标体积反推长边和质量的对照表，一批图一次压完，打包下载，不上传。">
+<meta property="og:url" content="https://nose996.github.io/tugong/compress.html">
+<meta property="og:type" content="article">
+<style>
+:root{--paper:#F7F5F0;--ink:#16150F;--muted:#6D685C;--line:#DCD7C9;--accent:#B03E12;--card:#FFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.85;padding:0 20px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:36px 0 90px}
+.top{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+.top a{font-family:Georgia,"Songti SC",SimSun,serif;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.top span{font-size:11px;color:var(--muted);letter-spacing:.1em}
+.crumb{font-size:11px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+h1{font-family:Georgia,"Songti SC",SimSun,serif;font-size:29px;line-height:1.45;font-weight:600;margin:26px 0 10px;letter-spacing:.02em}
+.lead{font-size:15px;color:#3B372E;margin-bottom:6px}
+h2{font-size:16px;margin:34px 0 10px;padding-left:10px;border-left:3px solid var(--accent);letter-spacing:.04em}
+p{margin:10px 0}
+ol,ul{margin:10px 0 10px 22px}
+li{margin:6px 0}
+.step{border:1px solid var(--line);background:var(--card);padding:14px 16px;margin:10px 0}
+.step b{color:var(--accent);font-size:12px;letter-spacing:.1em;display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-size:11px;color:var(--muted);letter-spacing:.08em;font-weight:400}
+code{background:#EFEBE0;padding:1px 5px;border-radius:2px;font-family:Consolas,"Courier New",monospace;font-size:13px}
+.q{border-top:1px solid var(--line);padding:14px 0}
+.q b{display:block;margin-bottom:4px}
+.q span{color:var(--muted)}
+.cta{margin:30px 0 0;border:1px solid var(--accent);background:#FBF3EC;padding:16px 18px}
+.cta .t{font-size:15px;margin-bottom:6px}
+.cta a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);margin-right:14px;font-size:14px}
+.nav{font-size:12px;color:var(--muted);margin-top:8px}
+.nav a{color:var(--muted);text-decoration:none;margin-right:12px;border-bottom:1px solid var(--line)}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">图工</a>
+    <span>本地图片批处理</span>
+  </div>
+  <div class="crumb">图工 · 把图片压到 200K 以内 · 更新于 2026-12-04</div>
+  <div class="nav">
+    <a href="howto.html">怎么用</a><a href="help.html">出错了怎么办</a><a href="compress.html">压到指定大小</a><a href="rename.html">按名单改名</a><a href="exif.html">去位置信息</a><a href="terms.html">收费与退款</a>
+  </div>
+
+  <h1>把图片压到 200K 以内</h1>
+  <p class="lead">「单张不超过 200KB」这种要求，工具里没有「填个 200 就自动算」的按钮，但有能照着抄的对照表：改长边、改质量，看卡片上的体积，两三次就能压到线下。</p>
+
+  <h2>按目标体积反推，照这张表调</h2>
+  <table>
+    <tr><th>目标体积</th><th>输出格式</th><th>长边</th><th>质量</th><th>实际大概</th></tr>
+    <tr><td>≤ 100 KB</td><td>JPG</td><td>1000</td><td>75%</td><td>60–95 KB</td></tr>
+    <tr><td>≤ 200 KB</td><td>JPG</td><td>1280</td><td>80%</td><td>120–190 KB</td></tr>
+    <tr><td>≤ 500 KB</td><td>JPG</td><td>1600</td><td>82%</td><td>250–450 KB</td></tr>
+    <tr><td>≤ 2 MB</td><td>JPG</td><td>2000</td><td>85%</td><td>0.8–1.8 MB</td></tr>
+    <tr><td>再小但要清楚</td><td>WebP</td><td>1280</td><td>80%</td><td>70–130 KB</td></tr>
+  </table>
+  <p>体积主要由三个东西决定：像素总量（长边）、编码质量、画面复杂度。同样参数下，一张树叶特写会比一张纯色背景大两三倍，所以表里的区间是范围，不是准数。</p>
+
+  <h2>调的顺序：先动长边，再动质量</h2>
+  <div class="step"><b>第一步</b>把长边设成表里对应目标的值，质量先按表填。</div>
+  <div class="step"><b>第二步</b>看每张卡片下面的「原体积 → 新体积」。超了就把长边再降 200，别先降质量——降质量掉的是细节，降长边掉的是你用不到的像素。</div>
+  <div class="step"><b>第三步</b>只有个别图超标时，单独把那一张拎出来跑，别为了它把整批压糊。</div>
+
+  <h2>为什么压不下去</h2>
+  <ul>
+    <li><b>一直用 PNG</b>：PNG 是无损格式，质量旋钮对它无效，只能改长边，或者换 JPG。</li>
+    <li><b>原图已经是截图或二次压缩图</b>：再压收益很小，甚至变大。</li>
+    <li><b>画面细节太多</b>：噪点、纹理、密密麻麻的文字，都会撑体积。这种只能靠降长边。</li>
+  </ul>
+
+  <h2>压完还要改名 / 分文件夹？</h2>
+  <p>同一个页面里能一起做：按 Excel 名单改名、按前缀编号、按拍摄日期分目录，输出 zip 里就是改好名、分好文件夹的结果。要压到「每张都严格小于 200KB」的批量活（几百张、还带命名规则），可以发我做，我跑完逐张核过体积再给你。</p>
+
+  <div class="cta">
+    <div class="t">几十张、规则简单，用免费工具自己跑；几百张、规则复杂、或者根本不想碰，把活给我——按你的规矩做完打包发你，先给样品再收钱。</div>
+    <a href="hire.html">看价目 →</a><a href="index.html">打开免费工具 →</a><a href="terms.html">收费与退款口径 →</a>
+  </div>
+
+  <h2>常见问题</h2>
+    <div class="q"><b>能保证每张都小于 200KB 吗？</b><span>工具是手动调参，不保证张张达标。要严格保证，我可以按你的上限逐张调、逐张核对后再交付。</span></div>
+    <div class="q"><b>压完还能看清吗？</b><span>长边 1280、质量 80 用于看图、发帖、商品图基本无损感；要印刷或再放大的，别低于 1600。</span></div>
+    <div class="q"><b>批量压会按比例保持吗？</b><span>会，按长边等比缩放，不会拉变形。</span></div>
+
+  <footer>
+    <span>图工 · 一个人的公司 · 照片不出这台电脑</span>
+    <span>要现成的，加微信 nose2520</span>
+  </footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"能保证每张都小于 200KB 吗？","acceptedAnswer":{"@type":"Answer","text":"工具是手动调参，不保证张张达标。要严格保证，我可以按你的上限逐张调、逐张核对后再交付。"}},{"@type":"Question","name":"压完还能看清吗？","acceptedAnswer":{"@type":"Answer","text":"长边 1280、质量 80 用于看图、发帖、商品图基本无损感；要印刷或再放大的，别低于 1600。"}},{"@type":"Question","name":"批量压会按比例保持吗？","acceptedAnswer":{"@type":"Answer","text":"会，按长边等比缩放，不会拉变形。"}}]}</script>
+</body>
+</html>

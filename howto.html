@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图工怎么用：拖进去、选规则、打包下载（三步）</title>
+<meta name="description" content="图工的完整用法：拖入图片、设置长边与质量、选格式、按 Excel 名单改名、按日期分文件夹、去位置信息，最后打包下载。全程在本地浏览器完成，不上传。">
+<link rel="canonical" href="https://nose996.github.io/tugong/howto.html">
+<meta property="og:title" content="图工怎么用：拖进去、选规则、打包下载（三步）">
+<meta property="og:description" content="图工的完整用法：拖入图片、设置长边与质量、选格式、按 Excel 名单改名、按日期分文件夹、去位置信息，最后打包下载。全程在本地浏览器完成，不上传。">
+<meta property="og:url" content="https://nose996.github.io/tugong/howto.html">
+<meta property="og:type" content="article">
+<style>
+:root{--paper:#F7F5F0;--ink:#16150F;--muted:#6D685C;--line:#DCD7C9;--accent:#B03E12;--card:#FFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.85;padding:0 20px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:36px 0 90px}
+.top{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+.top a{font-family:Georgia,"Songti SC",SimSun,serif;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.top span{font-size:11px;color:var(--muted);letter-spacing:.1em}
+.crumb{font-size:11px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+h1{font-family:Georgia,"Songti SC",SimSun,serif;font-size:29px;line-height:1.45;font-weight:600;margin:26px 0 10px;letter-spacing:.02em}
+.lead{font-size:15px;color:#3B372E;margin-bottom:6px}
+h2{font-size:16px;margin:34px 0 10px;padding-left:10px;border-left:3px solid var(--accent);letter-spacing:.04em}
+p{margin:10px 0}
+ol,ul{margin:10px 0 10px 22px}
+li{margin:6px 0}
+.step{border:1px solid var(--line);background:var(--card);padding:14px 16px;margin:10px 0}
+.step b{color:var(--accent);font-size:12px;letter-spacing:.1em;display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-size:11px;color:var(--muted);letter-spacing:.08em;font-weight:400}
+code{background:#EFEBE0;padding:1px 5px;border-radius:2px;font-family:Consolas,"Courier New",monospace;font-size:13px}
+.q{border-top:1px solid var(--line);padding:14px 0}
+.q b{display:block;margin-bottom:4px}
+.q span{color:var(--muted)}
+.cta{margin:30px 0 0;border:1px solid var(--accent);background:#FBF3EC;padding:16px 18px}
+.cta .t{font-size:15px;margin-bottom:6px}
+.cta a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);margin-right:14px;font-size:14px}
+.nav{font-size:12px;color:var(--muted);margin-top:8px}
+.nav a{color:var(--muted);text-decoration:none;margin-right:12px;border-bottom:1px solid var(--line)}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">图工</a>
+    <span>本地图片批处理</span>
+  </div>
+  <div class="crumb">图工 · 图工怎么用 · 更新于 2026-12-04</div>
+  <div class="nav">
+    <a href="howto.html">怎么用</a><a href="help.html">出错了怎么办</a><a href="compress.html">压到指定大小</a><a href="rename.html">按名单改名</a><a href="exif.html">去位置信息</a><a href="terms.html">收费与退款</a>
+  </div>
+
+  <h1>图工怎么用</h1>
+  <p class="lead">整个工具只有一个动作：把图拖进去。剩下的就是选规则、点打包。下面按「第一次用」的顺序写一遍，照着做能跑通。</p>
+
+  <h2>第一次用，先跑三张图</h2>
+  <div class="step"><b>第一步 打开</b>打开 <a href="index.html">图工首页</a>。不用注册、不用登录、不用装东西。看到那个虚线框就对了。</div>
+  <div class="step"><b>第二步 拖图</b>在文件夹里选中两三张图，拖进虚线框；也可以点虚线框选文件。图会变成一张张卡片，显示原图的长边、体积、格式。</div>
+  <div class="step"><b>第三步 打包下载</b>什么参数都不改，直接点「打包下载」。得到一个 zip，解开就是处理过的图。先确认这套流程在你这台电脑上跑得通，再上大批量。</div>
+
+  <h2>三个参数，决定输出</h2>
+  <table>
+    <tr><th>参数</th><th>填什么</th><th>说明</th></tr>
+    <tr><td>长边</td><td>1600（常见）</td><td>图片较长那条边的像素。填 0 表示不缩放。填得比原图还大会被放大，体积反而涨。</td></tr>
+    <tr><td>质量</td><td>80–85</td><td>只对 JPG / WebP 生效，PNG 是无损格式，调了也没用。</td></tr>
+    <tr><td>输出格式</td><td>JPG / WebP / PNG</td><td>不确定对方设备用什么，选 JPG 最保险；要透明背景选 PNG 或 WebP。</td></tr>
+  </table>
+
+  <h2>再加三条规则（可选）</h2>
+  <ul>
+    <li><b>按名单改名</b>：把 Excel 那一列名字复制粘贴进框里，一行一个。第 1 张图对第 1 个名字，依次往下。</li>
+    <li><b>前缀 + 编号</b>：不想拟名单，就填个前缀，自动编成 <code>图工-001</code>、<code>图工-002</code>。</li>
+    <li><b>按日期分文件夹</b>：几百张混在一起，按拍摄月份自动分目录，zip 解开就是分好的文件夹。</li>
+  </ul>
+
+  <h2>去位置信息是怎么做的</h2>
+  <p>导出的图是按画面重新编码生成的新文件，不是删原文件的字段。新文件里没有旧文件携带的 GPS 坐标、相机型号、拍摄时间，也就不存在「删不干净」的问题。要留原始文件就在导出前先备份一份，工具不会动你拖动之前的原文件。</p>
+
+  <h2>什么时候别用它，直接找人做</h2>
+  <ul>
+    <li>图超过 300 张，一次跑内存会吃紧，分批更稳。</li>
+    <li>规则是多层的（客户名 + 日期 + 项目号），或者名单散在好几个表里、还得先把对不上的挑出来。</li>
+    <li>图必须保持原始画质，只能改元数据、不能重编码。</li>
+  </ul>
+  <p>这几种情况都属于「工具做一半、人做一半」，可以直接发我，我看完给你一个固定价。</p>
+
+  <div class="cta">
+    <div class="t">几十张、规则简单，用免费工具自己跑；几百张、规则复杂、或者根本不想碰，把活给我——按你的规矩做完打包发你，先给样品再收钱。</div>
+    <a href="hire.html">看价目 →</a><a href="index.html">打开免费工具 →</a><a href="terms.html">收费与退款口径 →</a>
+  </div>
+
+  <h2>常见问题</h2>
+    <div class="q"><b>需要注册或登录吗？</b><span>不需要。打开网页就能用，没有任何账号体系。</span></div>
+    <div class="q"><b>会上传我的照片吗？</b><span>不会。页面里没有上传接口，处理在你自己电脑的浏览器里跑，断网也能用。</span></div>
+    <div class="q"><b>支持哪些格式？</b><span>常见图片格式都能读，输出可选 JPG、WebP、PNG。iPhone 的 HEIC 建议先在手机里导出成 JPG。</span></div>
+    <div class="q"><b>处理完原图会变吗？</b><span>不会。原文件一个字节都不动，改出来的结果另存为新文件。</span></div>
+
+  <footer>
+    <span>图工 · 一个人的公司 · 照片不出这台电脑</span>
+    <span>要现成的，加微信 nose2520</span>
+  </footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"需要注册或登录吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。打开网页就能用，没有任何账号体系。"}},{"@type":"Question","name":"会上传我的照片吗？","acceptedAnswer":{"@type":"Answer","text":"不会。页面里没有上传接口，处理在你自己电脑的浏览器里跑，断网也能用。"}},{"@type":"Question","name":"支持哪些格式？","acceptedAnswer":{"@type":"Answer","text":"常见图片格式都能读，输出可选 JPG、WebP、PNG。iPhone 的 HEIC 建议先在手机里导出成 JPG。"}},{"@type":"Question","name":"处理完原图会变吗？","acceptedAnswer":{"@type":"Answer","text":"不会。原文件一个字节都不动，改出来的结果另存为新文件。"}}]}</script>
+</body>
+</html>
